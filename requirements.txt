@@ -1,0 +1,31 @@
+# Kafka & Messaging
+confluent-kafka==2.3.0
+
+# Database
+psycopg2-binary==2.9.9
+
+# API (SaaS-first service)
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# ML
+scikit-learn==1.3.2
+
+# Visualization
+streamlit==1.29.0
+plotly==5.18.0
+
+# Testing
+pytest==7.4.4
+httpx==0.26.0
+
+# dbt (transformations)
+dbt-postgres==1.7.4
+
+# Utils
+python-dotenv==1.0.0
+schedule==1.2.1

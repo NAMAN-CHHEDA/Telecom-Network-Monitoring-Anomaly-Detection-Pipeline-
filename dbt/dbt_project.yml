@@ -1,0 +1,15 @@
+name: network_telemetry
+version: "1.0.0"
+config-version: 2
+profile: network_telemetry
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  partition_hours: 24

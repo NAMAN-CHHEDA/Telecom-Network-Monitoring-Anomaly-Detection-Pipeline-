@@ -1,0 +1,12 @@
+network_telemetry:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: telemetry
+      password: telemetry
+      dbname: network_telemetry
+      schema: public
+      threads: 4
